@@ -34,7 +34,7 @@ GitHub Actions `test` workflow.
 
 ## Team
 
-Punyashloka, Purnendu, Rahil, Ronak and Shylashree N, RV College of Engineering.
+Punyashloka, Purnendu, Rahil, Ronak, Shylashree N and Eleena Mohapatra, RV College of Engineering.
 
 ## Credits
 
